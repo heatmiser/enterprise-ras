@@ -37,6 +37,12 @@ Existing preparations and execution evidence are never overwritten. Use
 
 ## Bare-metal installation
 
+See the [bare-metal installation runbook](docs/BAREMETAL_INSTALL_RUNBOOK.md) for
+the complete phase sequence and
+[Ironic and Metal³ architecture](docs/IRONIC_METAL3_ARCHITECTURE_AND_LIFECYCLE.md)
+for component responsibilities, initial installation networking, and lifecycle
+evidence boundaries.
+
 After inspection and any optional cleaning complete, build fresh installation
 media with `make generate-ocp-iso`, then run these existing targets in order:
 
